@@ -41,7 +41,7 @@ work is findable.
 | Where | What it does |
 |---|---|
 | [Smarkets Sports Quant](https://github.com/pranay123-stack/Smarkets_Sports_Quant_Trading) — see [Algorithmic Sports Betting](https://github.com/pranay123-stack/algorithmic-sports-betting) | The only trained models in my public work: a scikit-learn RandomForest with a committed `model.pkl`, a Keras LSTM, and a hand-rolled PPO actor-critic. **Caveat: the repository does not currently run.** |
-| [Algorithmic Trading](https://github.com/pranay123-stack/algorithmic-trading) → `prediction-market-arbitrage-bot` | Sentence-transformer embeddings matching the same real-world event across Kalshi and Polymarket — genuine NLP, solving a real matching problem |
+| [Crypto Trading Strategies](https://github.com/pranay123-stack/crypto-trading-strategies) → `prediction-market-arbitrage-bot` | Sentence-transformer embeddings matching the same real-world event across Kalshi and Polymarket — genuine NLP, solving a real matching problem |
 
 ---
 
