@@ -57,7 +57,7 @@ automation, and belongs here only if "agent" is read as event-driven automation 
 than as AI.
 
 [View repository →](https://github.com/pranay123-stack/guardian-keeperhub) ·
-also in [Onchain Protocol Engineering](https://github.com/pranay123-stack/onchain-protocol-engineering)
+also in [Web3 Infrastructure](https://github.com/pranay123-stack/web3-infrastructure)
 
 ---
 
